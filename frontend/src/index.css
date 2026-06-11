@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    background-color: #FAF7F2;
+    color: #3D2B1F;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  /* Reusable button base */
+  .btn-primary {
+    @apply bg-sage text-white font-semibold py-3 px-6 rounded-2xl
+           active:scale-95 transition-transform duration-100
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-beige text-earth-dark font-semibold py-3 px-6 rounded-2xl
+           active:scale-95 transition-transform duration-100;
+  }
+  .btn-danger {
+    @apply bg-red-400 text-white font-semibold py-3 px-6 rounded-2xl
+           active:scale-95 transition-transform duration-100;
+  }
+  /* Card container */
+  .card {
+    @apply bg-white rounded-3xl shadow-sm border border-beige p-4;
+  }
+  /* Input field */
+  .input-field {
+    @apply w-full bg-cream border border-beige rounded-xl px-4 py-3
+           text-base focus:outline-none focus:ring-2 focus:ring-sage
+           placeholder-beige-dark;
+  }
+}
